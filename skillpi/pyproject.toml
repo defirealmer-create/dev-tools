@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "skillpi"
 version = "0.1.0"
-description = "Headless skill rack for Agent Skills — store, list, validate, and health-check on a Pi or any Linux box"
+description = "Headless rack for Agent Skills: list, validate, install SKILL.md folders on a Pi or Linux box, with a safe installer and a /health probe. Stdlib only."
 readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.10"

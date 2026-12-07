@@ -15,6 +15,12 @@
 
 Python 3.10+. Each folder is its own package, with a README, an MIT license, tests, and `examples/day_one.sh`. Install and run one without the others.
 
+## Who this helps
+
+You run agents on more than one machine, you maintain `SKILL.md` folders across more than one agent, or you want a diff of what showed up on your LAN overnight. Each tool below is a small, local answer to one of those.
+
+This is **not** a marketplace, a runtime, a new agent protocol, or an LLM. No network calls at check time. No telemetry. No daemon by default. Stdlib-first (PyYAML is the one runtime dep, in Crosspack only).
+
 | Tool | You use it when | First command |
 | --- | --- | --- |
 | [Skillpi](#skillpi) | You need a shelf of `SKILL.md` folders and a `/health` probe | `skillpi list` |
@@ -54,6 +60,10 @@ cd skillpi
 pip install -e ".[dev]"
 ./examples/day_one.sh
 ```
+
+**Who this is for:** you run a Pi, a NUC, or a homelab box that holds the `SKILL.md` folders your agents consume. You want one command that lists them, one that validates a new drop, and a `/health` endpoint a cron job or Uptime Kuma can poll.
+
+**Alternative:** run skills by hand per host, or roll your own loop. Skillpi is the one script that lists, validates, installs, and probes a shelf — nothing more.
 
 ---
 
@@ -107,6 +117,10 @@ pip install -e ".[dev]"
 ./examples/day_one.sh
 ```
 
+**Who this is for:** you write skills once and use them in Claude Code, Codex, Grok Build, and Cursor, and you keep hitting the same four failure modes — skill lands in the wrong folder, `name` disagrees with the folder, a `../` escapes the tree, or a "universal installer" maps Cursor to `.mdc` rules instead of `SKILL.md` skills.
+
+**Alternative:** four copies of the same `SKILL.md` and hoping the paths line up. Crosspack is the one script that lints once, prints where each host looks, and copies only when you pass `--write`.
+
 ---
 
 ## Verifykit
@@ -159,6 +173,10 @@ pip install -e ".[dev]"
 
 The day-one script scaffolds each kind, expects `verifykit check` to pass, removes a required artifact, and expects a nonzero exit.
 
+**Who this is for:** you write verify scripts for CI or for agent-produced work, and you have been burned by a script that says `echo "assert ok"` and exits 0. You want a gate that rejects the obvious lies, admits the ones it can still be fooled by, and kills a hung child process group after 60s.
+
+**Alternative:** `bats`, hand-rolled shell with `set -e`, a pytest assertion, or a verify script that mentions `assert` and exits 0 anyway. Verifykit's heuristic catches the obvious ones and prints the four it still misses, so you know what the gate does *not* cover.
+
 ---
 
 ## Lanledger
@@ -207,6 +225,40 @@ pip install -e ".[dev]"
 ./examples/day_one.sh
 ```
 
+**Who this is for:** you run a home or small-office LAN and you want to know what joined overnight, whether a device just changed its MAC, or whether the same MAC moved to a new IP. You want a hash-chained journal you can grep and verify, not another email daemon.
+
+**Alternative:** `arpwatch` (daemon, email per event, no journal diff), Pi-hole's device log, or scrolling `ip neigh` by hand. Lanledger writes a hash-chained append-only journal of structured events (`appeared`, `disappeared`, `mac_changed`, `ip_moved`, `port_or_dev_changed`) that `lanledger verify` can replay — and the MCP tool `what_changed` lets Claude Code, Cursor, or any MCP client ask the journal directly.
+
 ---
 
-Each package stays in its own folder. Open that folder’s README for the host tables, architecture notes, and checklists linked above.
+## Install from source
+
+PyPI releases are planned. Until then, each package installs from its folder in this repo:
+
+```bash
+git clone https://github.com/defirealmer-create/dev-tools
+cd dev-tools/<tool>      # one of: skillpi, crosspack, verifykit, lanledger
+pip install -e ".[dev]"  # dev extra adds pytest; runtime install is `pip install -e .`
+```
+
+Linux (laptop, server, Raspberry Pi) is the primary target. macOS runs three of four; Lanledger needs `ip neigh` or `/proc/net/arp` and will not find either on macOS.
+
+## Status
+
+| | |
+| --- | --- |
+| Tests | per-package GitHub Actions workflow (see badges in each tool's README) |
+| License | MIT, per package |
+| Python | 3.10+ (tested on 3.12 in CI) |
+| Runtime deps | Crosspack: PyYAML. Lanledger: stdlib for the CLI; `lanledger mcp` needs the `[mcp]` extra. Others: standard library only. |
+| Platforms | Linux (all four, CI-verified on ubuntu-latest). macOS (skillpi, crosspack, verifykit; not CI-verified). |
+
+## Contributing
+
+Open an issue first for new scope. Patches with tests welcome, especially:
+
+- a Crosspack host mapping for a new agent runtime
+- a Verifykit `kind` beyond `web-smoke`, `cli-assert`, `file-exists`
+- a Lanledger event type that the five-row table does not cover
+
+See each package's own `README.md` for host tables, architecture notes, and checklists.
