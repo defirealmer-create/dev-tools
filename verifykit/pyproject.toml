@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "verifykit"
 version = "0.1.0"
-description = "Exit-code gate for verify skills, with a trivial-script heuristic"
+description = "Exit-code gate for verify skills. Scaffolds web-smoke / cli-assert / file-exists kinds, rejects trivial scripts, 60s process-group timeout."
 readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.10"
