@@ -1,3 +1,13 @@
+<p align="center">
+  <img src="docs/assets/label.svg" alt="Lanledger shelf label: neighbor diffs and a hash chain" width="100%"/>
+</p>
+
+<p align="center">
+  <a href="https://github.com/defirealmer-create/dev-tools"><img alt="dev-tools shelf" src="https://img.shields.io/badge/shelf-dev--tools-0b0d10?style=flat-square&labelColor=171c24&color=e8a54b"/></a>
+  <img alt="python" src="https://img.shields.io/badge/python-3.10%2B-0b0d10?style=flat-square&labelColor=171c24&color=3ecfbe"/>
+  <img alt="license" src="https://img.shields.io/badge/license-MIT-0b0d10?style=flat-square&labelColor=171c24&color=e8a54b"/>
+</p>
+
 # Lanledger
 
 LAN neighbor diff journal. Snapshot the neighbor table, commit a diff, ask “what showed up overnight?”
@@ -88,8 +98,6 @@ Agent hook: `lanledger mcp` exposes tool `what_changed` (optional `since`) over 
 |------|----------------|-------------------------|
 | **arpwatch** | Classic ARP watcher: mail/syslog on new/changed Ethernet↔IP pairs, often as a daemon | Lanledger is snapshot→diff→JSONL on demand (or cron). No daemon, no mailer, agent-queryable `what-changed` / MCP |
 | **arpdvark** | Modern ARP/ND monitoring with richer alerting and runtime presence | Same gap: Lanledger is a **change journal**, not a live monitor. Prefer arpwatch/arpdvark when you want continuous watch + alerts; prefer Lanledger when you want an append-only overnight ledger an agent can read |
-
-Investigate, not buy. Paper / lab use for network hygiene — not financial or security-product advice.
 
 ## License
 

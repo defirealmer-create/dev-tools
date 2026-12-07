@@ -13,7 +13,7 @@ Acceptance criteria for Verifykit v1.
 | V-07 | README day-one + rival honesty vs Promptfoo | Pass |
 | V-08 | MIT LICENSE, pytest≥8, `examples/day_one.sh` | Pass |
 | V-09 | Docs: ARCHITECTURE.md, CHECKLIST.md | Pass |
-| V-10 | Paper-only disclaimer (investigate, not buy) | Pass |
+| V-10 | README states the exit-code gate and the heuristic’s bypasses | Pass |
 
 ## Evidence
 

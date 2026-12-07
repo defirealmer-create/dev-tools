@@ -1,3 +1,13 @@
+<p align="center">
+  <img src="docs/assets/label.svg" alt="Verifykit shelf label: exit code and a 60 second timeout" width="100%"/>
+</p>
+
+<p align="center">
+  <a href="https://github.com/defirealmer-create/dev-tools"><img alt="dev-tools shelf" src="https://img.shields.io/badge/shelf-dev--tools-0b0d10?style=flat-square&labelColor=171c24&color=e8a54b"/></a>
+  <img alt="python" src="https://img.shields.io/badge/python-3.10%2B-0b0d10?style=flat-square&labelColor=171c24&color=3ecfbe"/>
+  <img alt="license" src="https://img.shields.io/badge/license-MIT-0b0d10?style=flat-square&labelColor=171c24&color=e8a54b"/>
+</p>
+
 # Verifykit
 
 **Exit-code gate for verify skills, with a trivial-script heuristic and a 60s process-group timeout.**
@@ -25,8 +35,6 @@ fixtures and require the verify script to return nonzero on them. This
 package does not do that. Verifykit does not grade model answers.
 
 Not a Promptfoo clone. Not a browser cloud.
-
-Paper only — investigate, not buy. Flags, not vouches. No real-money advice.
 
 ---
 
@@ -119,7 +127,6 @@ Runs every verify script in the skill. The gate is the exit code, plus the heuri
 
 - **Not Promptfoo** — no eval harness, no provider matrix, no scorecards.
 - **Not a browser cloud** — `web-smoke` reads a local fixture file only.
-- **Not investment advice** — paper only; investigate, not buy.
 
 ---
 

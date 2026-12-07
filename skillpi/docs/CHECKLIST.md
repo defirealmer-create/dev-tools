@@ -13,7 +13,7 @@ Acceptance criteria for Skillpi v1.
 | S-07 | Zero runtime deps; MIT LICENSE; pytest ≥8 | Pass | Pass |
 | S-08 | No secrets in tree (no `.env`, no credentials) | Pass | Pass |
 | S-09 | Differentiated: no LLM chat UI; no agent loop | — | Pass |
-| S-10 | Paper only / investigate-not-buy disclaimer in README | — | Pass |
+| S-10 | README states the rack job and the limits (no chat, no script execution) | — | Pass |
 
 ## Docs coverage notes
 
@@ -25,7 +25,7 @@ Acceptance criteria for Skillpi v1.
 - **S-06 / S-09** — README “What it is (and is not)” + rival honesty.
 - **S-07** — `pyproject.toml` empty `dependencies`, `dev = ["pytest>=8.0"]`, LICENSE.
 - **S-08** — `.gitignore` covers `.env*`.
-- **S-10** — README callout under the title.
+- **S-10** — README “What it is (and is not)” and the OpenClaw section.
 
 ## Recheck notes
 

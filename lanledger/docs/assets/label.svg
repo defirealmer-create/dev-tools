@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="168" viewBox="0 0 1280 168" role="img" aria-labelledby="title desc">
+  <title id="title">Lanledger</title>
+  <desc id="desc">Shelf label: Lanledger is the neighbor journal on the dev-tools shelf.</desc>
+  <rect width="1280" height="168" fill="#0b0d10"/>
+  <g stroke="#7aa2ff" stroke-width="2" fill="none" opacity="0.8">
+    <path d="M24 20h36M24 20v36"/>
+    <path d="M1256 20h-36M1256 20v36"/>
+    <path d="M24 148h36M24 148v-36"/>
+    <path d="M1256 148h-36M1256 148v-36"/>
+  </g>
+  <text x="48" y="72" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#7aa2ff">DEV TOOLS  ·  04  LEDGER</text>
+  <text x="48" y="118" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="40" font-weight="700" fill="#e8eef2">LANLEDGER</text>
+  <text x="400" y="118" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" fill="#9fb0c3">neighbor diffs · hash chain</text>
+</svg>

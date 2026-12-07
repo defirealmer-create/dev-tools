@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="168" viewBox="0 0 1280 168" role="img" aria-labelledby="title desc">
+  <title id="title">Verifykit</title>
+  <desc id="desc">Shelf label: Verifykit is the exit-code gate on the dev-tools shelf.</desc>
+  <rect width="1280" height="168" fill="#0b0d10"/>
+  <g stroke="#e8eef2" stroke-width="2" fill="none" opacity="0.55">
+    <path d="M24 20h36M24 20v36"/>
+    <path d="M1256 20h-36M1256 20v36"/>
+    <path d="M24 148h36M24 148v-36"/>
+    <path d="M1256 148h-36M1256 148v-36"/>
+  </g>
+  <text x="48" y="72" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#e8eef2">DEV TOOLS  ·  03  GATE</text>
+  <text x="48" y="118" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="40" font-weight="700" fill="#e8eef2">VERIFYKIT</text>
+  <text x="380" y="118" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" fill="#9fb0c3">exit code · 60s timeout</text>
+</svg>

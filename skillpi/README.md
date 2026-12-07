@@ -1,3 +1,13 @@
+<p align="center">
+  <img src="docs/assets/label.svg" alt="Skillpi shelf label: stores skills, does not run them" width="100%"/>
+</p>
+
+<p align="center">
+  <a href="https://github.com/defirealmer-create/dev-tools"><img alt="dev-tools shelf" src="https://img.shields.io/badge/shelf-dev--tools-0b0d10?style=flat-square&labelColor=171c24&color=e8a54b"/></a>
+  <img alt="python" src="https://img.shields.io/badge/python-3.10%2B-0b0d10?style=flat-square&labelColor=171c24&color=3ecfbe"/>
+  <img alt="license" src="https://img.shields.io/badge/license-MIT-0b0d10?style=flat-square&labelColor=171c24&color=e8a54b"/>
+</p>
+
 # Skillpi
 
 **Headless Agent Skills rack** — store, list, validate, install `SKILL.md`
@@ -7,10 +17,6 @@ Skillpi does **not** run or execute skills. It manages the shelf. Another
 runtime (Cursor, Codex, Hermes, …) consumes `SKILL.md`. `/health` reports
 process + validate status (`ok:false` / HTTP 503 when the root is missing or
 a listed skill fails validate) — not “cron will succeed.”
-
-> **Investigate, not buy.** Skillpi is tooling for managing skill folders.
-> It does not give trading advice, place orders, or vouch for tokens.
-> Paper only.
 
 ---
 

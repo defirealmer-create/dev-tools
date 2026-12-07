@@ -12,6 +12,7 @@
   <img alt="python" src="https://img.shields.io/badge/python-3.10%2B-0b0d10?style=flat-square&labelColor=171c24&color=3ecfbe"/>
   <img alt="license" src="https://img.shields.io/badge/license-MIT-0b0d10?style=flat-square&labelColor=171c24&color=e8a54b"/>
   <img alt="hosts" src="https://img.shields.io/badge/hosts-claude%20%7C%20codex%20%7C%20grok%20%7C%20cursor-0b0d10?style=flat-square&labelColor=171c24&color=9fb0c3"/>
+  <a href="https://github.com/defirealmer-create/dev-tools"><img alt="dev-tools shelf" src="https://img.shields.io/badge/shelf-dev--tools-0b0d10?style=flat-square&labelColor=171c24&color=e8a54b"/></a>
 </p>
 
 ---
@@ -180,5 +181,5 @@ Not a skill marketplace. Not a new agent runtime. Not a full replacement for `sk
 ---
 
 <p align="center">
-  <sub>PACKING SLIP THEME · investigate, don’t tip · flags, not vouches</sub>
+  <sub>PACKING SLIP THEME · dry-run by default · scripts never run during check or map</sub>
 </p>

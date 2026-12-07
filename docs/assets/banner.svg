@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="560" viewBox="0 0 1280 560" role="img" aria-labelledby="title desc">
+  <title id="title">Dev tools</title>
+  <desc id="desc">Packing slip for four local tools: Skillpi, Crosspack, Verifykit, and Lanledger.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0d10"/>
+      <stop offset="60%" stop-color="#12161c"/>
+      <stop offset="100%" stop-color="#10181a"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#1c2430" stroke-width="1"/>
+    </pattern>
+    <style>
+      .card { opacity: 1; }
+      @media (prefers-reduced-motion: reduce) {
+        .card { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <rect width="1280" height="560" fill="url(#bg)"/>
+  <rect width="1280" height="560" fill="url(#grid)" opacity="0.5"/>
+
+  <g stroke="#3ecfbe" stroke-width="2" fill="none" opacity="0.75">
+    <path d="M28 28h44M28 28v44"/>
+    <path d="M1252 28h-44M1252 28v44"/>
+    <path d="M28 532h44M28 532v-44"/>
+    <path d="M1252 532h-44M1252 532v-44"/>
+  </g>
+
+  <text x="48" y="78" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="44" font-weight="700" fill="#e8eef2">DEV TOOLS</text>
+  <text x="360" y="78" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" fill="#9fb0c3">four local tools · one shelf</text>
+  <text x="1048" y="72" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#e8a54b">SLIP 04</text>
+  <text x="1048" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#9fb0c3">MIT · PY 3.10+</text>
+
+  <line x1="48" y1="104" x2="1232" y2="104" stroke="#2a3442" stroke-width="1" stroke-dasharray="2 6"/>
+
+  <!-- 01 skillpi -->
+  <g class="card">
+    <rect x="48" y="132" width="280" height="340" rx="10" fill="#171c24" stroke="#3ecfbe" stroke-width="1.5"/>
+    <rect x="48" y="132" width="280" height="8" fill="#3ecfbe"/>
+    <text x="72" y="176" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#3ecfbe">01  RACK</text>
+    <text x="72" y="218" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="28" font-weight="700" fill="#e8eef2">skillpi</text>
+    <text x="72" y="262" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" fill="#e8eef2">list · validate</text>
+    <text x="72" y="288" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" fill="#e8eef2">install · /health</text>
+    <text x="72" y="340" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" fill="#9fb0c3">stores SKILL.md</text>
+    <text x="72" y="364" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" fill="#9fb0c3">does not run them</text>
+    <text x="72" y="432" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#3ecfbe">stdlib only</text>
+  </g>
+
+  <!-- 02 crosspack -->
+  <g class="card">
+    <rect x="348" y="132" width="280" height="340" rx="10" fill="#171c24" stroke="#e8a54b" stroke-width="1.5"/>
+    <rect x="348" y="132" width="280" height="8" fill="#e8a54b"/>
+    <text x="372" y="176" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#e8a54b">02  PATHS</text>
+    <text x="372" y="218" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="26" font-weight="700" fill="#e8eef2">crosspack</text>
+    <text x="372" y="262" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" fill="#e8eef2">claude · codex</text>
+    <text x="372" y="288" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" fill="#e8eef2">grok · cursor</text>
+    <text x="372" y="340" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" fill="#9fb0c3">where a skill lands</text>
+    <text x="372" y="364" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" fill="#9fb0c3">copy only if you ask</text>
+    <text x="372" y="432" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#e8a54b">dry-run first</text>
+  </g>
+
+  <!-- 03 verifykit -->
+  <g class="card">
+    <rect x="648" y="132" width="280" height="340" rx="10" fill="#171c24" stroke="#e8eef2" stroke-width="1.5"/>
+    <rect x="648" y="132" width="280" height="8" fill="#e8eef2"/>
+    <text x="672" y="176" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#e8eef2">03  GATE</text>
+    <text x="672" y="218" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="26" font-weight="700" fill="#e8eef2">verifykit</text>
+    <text x="672" y="262" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" fill="#e8eef2">exit code</text>
+    <text x="672" y="288" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" fill="#e8eef2">60s process group</text>
+    <text x="672" y="340" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" fill="#9fb0c3">blocks trivial scripts</text>
+    <text x="672" y="364" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" fill="#9fb0c3">not a semantic proof</text>
+    <text x="672" y="432" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#e8eef2">red stays red</text>
+  </g>
+
+  <!-- 04 lanledger -->
+  <g class="card">
+    <rect x="948" y="132" width="284" height="340" rx="10" fill="#171c24" stroke="#7aa2ff" stroke-width="1.5"/>
+    <rect x="948" y="132" width="284" height="8" fill="#7aa2ff"/>
+    <text x="972" y="176" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#7aa2ff">04  LEDGER</text>
+    <text x="972" y="218" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="26" font-weight="700" fill="#e8eef2">lanledger</text>
+    <text x="972" y="262" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" fill="#e8eef2">appeared · moved</text>
+    <text x="972" y="288" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" fill="#e8eef2">gone · mac changed</text>
+    <text x="972" y="340" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" fill="#9fb0c3">neighbor-table diffs</text>
+    <text x="972" y="364" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" fill="#9fb0c3">hash-chained journal</text>
+    <text x="972" y="432" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#7aa2ff">local only</text>
+  </g>
+
+  <text x="48" y="516" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" fill="#6f8196">EACH FOLDER HAS ITS OWN README, TESTS, AND day_one.sh</text>
+</svg>

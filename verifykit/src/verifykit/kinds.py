@@ -30,7 +30,7 @@ _reg(
 name: file-exists
 description: >
   Exit nonzero unless listed paths exist. Use after an agent edit that must
-  leave specific files behind. Paper only — investigate, not buy.
+  leave specific files behind.
 ---
 
 # Verify: file exists
@@ -106,7 +106,7 @@ _reg(
 name: cli-assert
 description: >
   Run a command and exit nonzero unless the exit code is 0 and an expected token
-  appears in stdout. Paper only — investigate, not buy.
+  appears in stdout.
 ---
 
 # Verify: CLI assert
@@ -155,7 +155,7 @@ _reg(
 name: web-smoke
 description: >
   Exit nonzero unless a local HTML fixture still contains expected markers.
-  Fixture-based — no browser cloud, no network. Paper only — investigate, not buy.
+  Fixture-based — no browser cloud, no network.
 ---
 
 # Verify: web smoke
@@ -206,7 +206,7 @@ if __name__ == "__main__":
                 "</head>\n"
                 '<body data-verifykit="web-smoke">\n'
                 "  <h1>Verifykit local smoke fixture</h1>\n"
-                "  <p>No network. Paper only — investigate, not buy.</p>\n"
+                "  <p>No network. Local fixture only.</p>\n"
                 "</body>\n"
                 "</html>\n"
             )
