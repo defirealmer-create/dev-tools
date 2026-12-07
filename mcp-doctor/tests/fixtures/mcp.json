@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "broken-spawn": {
+      "command": "/does/not/exist/mcp-server-xyz",
+      "args": []
+    },
+    "healthy": {
+      "command": "python3",
+      "args": ["{FIXTURE_DIR}/healthy_server.py"]
+    },
+    "slow": {
+      "command": "python3",
+      "args": ["{FIXTURE_DIR}/healthy_server.py", "--hang"]
+    }
+  }
+}
