@@ -1,0 +1,11 @@
+{
+  "schema": "lanledger.snapshot.v1",
+  "captured_at": "2026-12-06T22:00:00+00:00",
+  "neighbors": [
+    {"ip": "192.168.1.10", "mac": "aa:bb:cc:dd:ee:01", "dev": "eth0", "state": "REACHABLE"},
+    {"ip": "192.168.1.20", "mac": "aa:bb:cc:dd:ee:02", "dev": "eth0", "state": "STALE"},
+    {"ip": "192.168.1.30", "mac": "aa:bb:cc:dd:ee:03", "dev": "wlan0", "state": "REACHABLE"},
+    {"ip": "192.168.1.40", "mac": "aa:bb:cc:dd:ee:04", "dev": "eth0", "state": "REACHABLE"},
+    {"ip": "192.168.1.50", "mac": "aa:bb:cc:dd:ee:05", "dev": "eth0", "state": "DELAY"}
+  ]
+}

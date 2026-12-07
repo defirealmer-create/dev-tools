@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="title desc">
+  <title id="title">Crosspack</title>
+  <desc id="desc">Animated packing-slip banner: one skill crate mapped to Claude, Codex, Grok, and Cursor.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0d10"/>
+      <stop offset="55%" stop-color="#12161c"/>
+      <stop offset="100%" stop-color="#0f1a1c"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#1c2430" stroke-width="1"/>
+    </pattern>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000" flood-opacity="0.45"/>
+    </filter>
+    <style>
+      .dash { stroke-dasharray: 8 10; animation: march 1.8s linear infinite; }
+      .pulse { animation: pulse 2.4s ease-in-out infinite; }
+      .rise { opacity: 0; animation: rise 0.9s ease forwards; }
+      .r1 { animation-delay: 0.1s; }
+      .r2 { animation-delay: 0.25s; }
+      .r3 { animation-delay: 0.4s; }
+      .r4 { animation-delay: 0.55s; }
+      .crate { animation: settle 1.1s ease-out both; }
+      @keyframes march { to { stroke-dashoffset: -36; } }
+      @keyframes pulse { 0%,100% { opacity: 0.55; } 50% { opacity: 1; } }
+      @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+      @keyframes settle { from { opacity: 0; transform: translateY(18px) scale(0.98); } to { opacity: 1; transform: translateY(0) scale(1); } }
+      @media (prefers-reduced-motion: reduce) {
+        .dash, .pulse, .rise, .crate { animation: none !important; opacity: 1 !important; }
+      }
+    </style>
+  </defs>
+
+  <rect width="1280" height="420" fill="url(#bg)"/>
+  <rect width="1280" height="420" fill="url(#grid)" opacity="0.55"/>
+
+  <!-- packing stamp corner marks -->
+  <g stroke="#3ecfbe" stroke-width="2" fill="none" opacity="0.7">
+    <path d="M36 36h48M36 36v48"/>
+    <path d="M1244 36h-48M1244 36v48"/>
+    <path d="M36 384h48M36 384v-48"/>
+    <path d="M1244 384h-48M1244 384v-48"/>
+  </g>
+
+  <!-- left: source crate -->
+  <g class="crate" filter="url(#soft)">
+    <rect x="70" y="110" width="280" height="220" rx="10" fill="#171c24" stroke="#e8a54b" stroke-width="2"/>
+    <rect x="70" y="110" width="280" height="42" fill="#e8a54b"/>
+    <text x="210" y="138" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="700" fill="#0b0d10">SKILL CRATE</text>
+    <text x="96" y="188" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" fill="#e8eef2">name: review-pr</text>
+    <text x="96" y="218" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" fill="#9fb0c3">SKILL.md + scripts/</text>
+    <text x="96" y="248" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" fill="#9fb0c3">lint · paths · map</text>
+    <circle class="pulse" cx="310" cy="290" r="8" fill="#3ecfbe"/>
+    <text x="96" y="296" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#3ecfbe">READY TO PACK</text>
+  </g>
+
+  <!-- routing lines -->
+  <g fill="none" stroke="#e8a54b" stroke-width="2" opacity="0.85">
+    <path class="dash" d="M350 220 C470 220, 470 120, 590 120"/>
+    <path class="dash" d="M350 220 C470 220, 470 180, 590 180"/>
+    <path class="dash" d="M350 220 C470 220, 470 260, 590 260"/>
+    <path class="dash" d="M350 220 C470 220, 470 320, 590 320"/>
+  </g>
+
+  <!-- host dockets -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
+    <g class="rise r1">
+      <rect x="590" y="92" width="560" height="48" rx="8" fill="#171c24" stroke="#3ecfbe" stroke-width="1.5"/>
+      <text x="614" y="122" font-size="16" fill="#3ecfbe">claude</text>
+      <text x="720" y="122" font-size="16" fill="#e8eef2">.claude/skills/review-pr/</text>
+    </g>
+    <g class="rise r2">
+      <rect x="590" y="152" width="560" height="48" rx="8" fill="#171c24" stroke="#e8a54b" stroke-width="1.5"/>
+      <text x="614" y="182" font-size="16" fill="#e8a54b">codex</text>
+      <text x="720" y="182" font-size="16" fill="#e8eef2">.agents/skills/review-pr/</text>
+      <text x="1048" y="182" font-size="13" fill="#9fb0c3">shared</text>
+    </g>
+    <g class="rise r3">
+      <rect x="590" y="212" width="560" height="48" rx="8" fill="#171c24" stroke="#7aa2ff" stroke-width="1.5"/>
+      <text x="614" y="242" font-size="16" fill="#7aa2ff">grok</text>
+      <text x="720" y="242" font-size="16" fill="#e8eef2">.grok/skills/review-pr/</text>
+    </g>
+    <g class="rise r4">
+      <rect x="590" y="272" width="560" height="48" rx="8" fill="#171c24" stroke="#e8a54b" stroke-width="1.5"/>
+      <text x="614" y="302" font-size="16" fill="#e8a54b">cursor</text>
+      <text x="720" y="302" font-size="16" fill="#e8eef2">.agents/skills/review-pr/</text>
+      <text x="1048" y="302" font-size="13" fill="#9fb0c3">shared</text>
+    </g>
+  </g>
+
+  <text x="70" y="72" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="42" font-weight="700" fill="#e8eef2">CROSSPACK</text>
+  <text x="420" y="72" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" fill="#9fb0c3">one skill · four honest destinations</text>
+  <text x="70" y="392" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" fill="#6f8196">PACKING SLIP THEME · v0.1 · dry-run by default · never executes skill scripts</text>
+</svg>

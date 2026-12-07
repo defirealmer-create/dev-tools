@@ -1,0 +1,1 @@
+Safe file inside the skill; the body still declares an escaping path.

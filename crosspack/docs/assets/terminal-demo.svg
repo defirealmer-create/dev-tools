@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="360" viewBox="0 0 920 360" role="img" aria-labelledby="t d">
+  <title id="t">Crosspack day-one terminal</title>
+  <desc id="d">Animated terminal showing check, paths, and map dry-run.</desc>
+  <defs>
+    <style>
+      .line { opacity: 0; animation: typein 0.01s ease forwards; }
+      .l1 { animation-delay: 0.3s; }
+      .l2 { animation-delay: 1.0s; }
+      .l3 { animation-delay: 1.7s; }
+      .l4 { animation-delay: 2.4s; }
+      .l5 { animation-delay: 3.1s; }
+      .l6 { animation-delay: 3.8s; }
+      .l7 { animation-delay: 4.5s; }
+      .cursor { animation: blink 1s step-end infinite; }
+      @keyframes typein { to { opacity: 1; } }
+      @keyframes blink { 50% { opacity: 0; } }
+      @media (prefers-reduced-motion: reduce) {
+        .line, .cursor { animation: none !important; opacity: 1 !important; }
+      }
+    </style>
+  </defs>
+  <rect width="920" height="360" rx="14" fill="#0b0d10" stroke="#243041"/>
+  <rect width="920" height="40" rx="14" fill="#151a22"/>
+  <circle cx="28" cy="20" r="6" fill="#ff5f57"/>
+  <circle cx="48" cy="20" r="6" fill="#febc2e"/>
+  <circle cx="68" cy="20" r="6" fill="#28c840"/>
+  <text x="460" y="26" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="13" fill="#6f8196">crosspack · day one</text>
+
+  <g font-family="ui-monospace, Menlo, monospace" font-size="15" fill="#e8eef2">
+    <text class="line l1" x="28" y="78"><tspan fill="#3ecfbe">$</tspan> crosspack check ./review-pr</text>
+    <text class="line l2" x="28" y="112" fill="#3ecfbe">ok: review-pr</text>
+    <text class="line l3" x="28" y="146"><tspan fill="#3ecfbe">$</tspan> crosspack paths ./review-pr</text>
+    <text class="line l4" x="28" y="180" fill="#9fb0c3">claude | project | .claude/skills/review-pr/</text>
+    <text class="line l5" x="28" y="214" fill="#9fb0c3">codex  | project | .agents/skills/review-pr/ | shared</text>
+    <text class="line l6" x="28" y="248"><tspan fill="#3ecfbe">$</tspan> crosspack map ./review-pr</text>
+    <text class="line l7" x="28" y="282" fill="#e8a54b">… | would_copy | review-pr   <tspan class="cursor" fill="#e8eef2">█</tspan></text>
+  </g>
+  <text x="28" y="330" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#6f8196">dry-run by default · --write to place · shared_ok when Codex+Cursor share a path</text>
+</svg>

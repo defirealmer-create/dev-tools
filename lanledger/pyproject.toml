@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lanledger"
+version = "0.1.0"
+description = "Append-only LAN host/MAC/dev change journal with agent what-changed queries"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "Hunter / Lanledger" }]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0", "mcp>=1.0"]
+mcp = ["mcp>=1.0"]
+
+[project.scripts]
+lanledger = "lanledger.cli:main"
+lanledger-mcp = "lanledger.mcp_server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

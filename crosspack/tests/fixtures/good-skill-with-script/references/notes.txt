@@ -1,0 +1,1 @@
+Harmless reference notes for lint fixtures.
