@@ -4,11 +4,11 @@ on:
   push:
     branches: ["**"]
     paths:
-      - "lanledger/**"
+      - "packages/lanledger/**"
       - ".github/workflows/lanledger.yml"
   pull_request:
     paths:
-      - "lanledger/**"
+      - "packages/lanledger/**"
       - ".github/workflows/lanledger.yml"
 
 permissions:
@@ -20,7 +20,7 @@ jobs:
     runs-on: ubuntu-latest
     defaults:
       run:
-        working-directory: lanledger
+        working-directory: packages/lanledger
     steps:
       # pins: actions/checkout@v4 / actions/setup-python@v5
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262

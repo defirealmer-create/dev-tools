@@ -3,11 +3,11 @@ name: crosspack
 on:
   push:
     paths:
-      - "crosspack/**"
+      - "packages/crosspack/**"
       - ".github/workflows/crosspack.yml"
   pull_request:
     paths:
-      - "crosspack/**"
+      - "packages/crosspack/**"
       - ".github/workflows/crosspack.yml"
 
 permissions:
@@ -19,7 +19,7 @@ jobs:
     runs-on: ubuntu-latest
     defaults:
       run:
-        working-directory: crosspack
+        working-directory: packages/crosspack
     steps:
       # pins: actions/checkout@v4 / actions/setup-python@v5
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262

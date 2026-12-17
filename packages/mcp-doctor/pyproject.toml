@@ -3,7 +3,7 @@ requires = ["setuptools>=68", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "mcp-doctor"
+name = "realmer-mcp-doctor"
 version = "0.1.0"
 description = "Diagnose why an MCP server won't connect. Reads .mcp.json / claude_desktop_config.json, pings each server (stdio or HTTP), prints the exact failure and a fix hint. Stdlib only."
 readme = "README.md"
