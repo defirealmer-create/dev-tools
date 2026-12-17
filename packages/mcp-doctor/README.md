@@ -12,6 +12,8 @@
 
 **Reads an MCP config, probes each configured server, prints why the broken ones broke.**
 
+Install: `pip install realmer-mcp-doctor`. Command: `mcp-doctor`.
+
 It opens `.mcp.json` (Claude Code) or `claude_desktop_config.json` (Claude
 Desktop), spawns each stdio server with its configured command, sends one
 MCP `initialize` JSON-RPC request, and waits for the response within a

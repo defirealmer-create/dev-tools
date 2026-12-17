@@ -12,6 +12,8 @@
 
 **Exit-code gate for verify skills, with a trivial-script heuristic and a 60s process-group timeout.**
 
+Install: `pip install realmer-verifykit`. Command: `verifykit`.
+
 The check runs `scripts/verify.sh` and `scripts/verify.py` when they exist.
 It exits nonzero when a script is missing, when the heuristic rejects the
 script, or when a script exits nonzero. A signal death is reported as

@@ -3,11 +3,11 @@ name: mcp-doctor
 on:
   push:
     paths:
-      - "mcp-doctor/**"
+      - "packages/mcp-doctor/**"
       - ".github/workflows/mcp-doctor.yml"
   pull_request:
     paths:
-      - "mcp-doctor/**"
+      - "packages/mcp-doctor/**"
       - ".github/workflows/mcp-doctor.yml"
 
 permissions:
@@ -19,7 +19,7 @@ jobs:
     runs-on: ubuntu-latest
     defaults:
       run:
-        working-directory: mcp-doctor
+        working-directory: packages/mcp-doctor
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
